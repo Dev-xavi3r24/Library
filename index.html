@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <div id ="library">
+    
+    </div>
+    
+    <button id="newBookBtn">New Book</button>
+      <dialog id="bookDialog">
+        <form id="bookForm">
+          <div class="author">
+            <label for="author">Author</label>
+            <input type="text" id="author" name="author" required>
+          </div>
+
+          <div class="title">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required>
+          </div>
+          <div class="pages">
+            <label for="pages">Pages</label>
+            <input type="number" id="pages" name="pages" required>
+          </div>
+          <div class="read">
+            <label for="read">Read</label>
+            <input type="checkbox" id="read" name="read">
+          </div>
+          <div class="comments">
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments"></textarea>
+          </div>
+          <div class="formBtns">
+            <button id="submitBtn" type="submit">Send form</button>
+           <button id="cancelBtn" type="button">Cancel</button>
+          </div>
+          
+        </form>
+      </dialog>
+    <script src="./script.js"></script>
+  </body>
+</html>

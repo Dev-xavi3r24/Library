@@ -1,0 +1,67 @@
+
+:root{
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --buttons: #3b82f6;
+  --text : #1e293b;
+  
+}
+
+body{
+  background-color: var(--bg);
+  color: var(--text);
+}
+#library{
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+  gap: 16px;
+  padding: 10px;
+}
+.book_Card{
+  border: 3px solid black;
+  border-radius: 5px;
+  background-color: var(--card);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  padding: 10px;
+}
+button{
+  background-color: var(--buttons);
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  color: white; 
+  cursor: pointer;
+  
+}
+button:hover{
+  background-color: blue;
+}
+.book_Card > button{
+  margin-right: 5px;
+}
+dialog{
+  border: 3px solid black;
+  border-radius: 5px;
+  background-color: var(--card);
+  padding: 10px;
+}
+
+form div{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+form input[type="text"], 
+form input[type="number"],
+form textarea{
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+dialog::backdrop{
+  background-color: rgba(0, 0, 0, 0.5);
+}
